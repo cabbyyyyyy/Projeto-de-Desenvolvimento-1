@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Interativo</title>
+  <link rel="stylesheet" href="../Css/Styles.css">
+  <script src="../JavaScript/scripts.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body class="dark-theme">
+  <header>
+    <div class="header-icons">
+      <span id="light-icon" class="theme-toggle" role="button" tabindex="0" aria-label="Alternar tema">☀️</span>
+      <span id="dark-icon" class="theme-toggle" role="button" tabindex="0" aria-label="Alternar tema">🌙</span>
+    </div>
+  </header>
+  <main>
+    <a href="../index.html" class="back-link" style="margin-left: 20px; margin-top: 20px;">⬅ Voltar para a Home</a>
+    <h1 class="t-descarte">Quiz Interativo</h1>
+    <div class="container2" style="text-align: center;">
+      <form id="quiz-form">
+        <div class="quiz-question">
+          <p>1. O que é lixo eletrônico (e-lixo)?</p>
+          <label><input type="radio" name="q1" value="a"> a) Restos de comida e materiais orgânicos.</label>
+          <label><input type="radio" name="q1" id="q1-certa" value="b"> b) Dispositivos eletrônicos descartados, como
+            celulares e pilhas.</label>
+          <label><input type="radio" name="q1" value="c"> c) Apenas plásticos e vidros comuns.</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>2. Quais destas substâncias tóxicas são frequentemente encontradas no lixo eletrônico?</p>
+          <label><input type="radio" name="q2" id="q2-certa" value="a"> a) Mercúrio, cádmio e chumbo.</label>
+          <label><input type="radio" name="q2" value="b"> b) Cálcio, ferro e zinco.</label>
+          <label><input type="radio" name="q2" value="c"> c) Ouro, prata e cobre.</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>3. Qual é a forma correta de descartar o lixo eletrônico?</p>
+          <label><input type="radio" name="q3" value="a"> a) Jogar no lixo comum ou reciclável.</label>
+          <label><input type="radio" name="q3" value="b"> b) Desmontar em casa e jogar fora.</label>
+          <label><input type="radio" name="q3" id="q3-certa" value="c"> c) Levar a pontos de coleta ou participar de
+            programas de reciclagem.</label>
+        </div>
+
+        <button type="button" onclick="verificarRespostas()">Ver Resultado</button>
+      </form>
+
+      <div id="respostas">
+        <p id="pontuacao"></p>
+        <h3>Gabarito:</h3>
+        <p><strong>Questão 1:</strong> A resposta certa é a <strong>b</strong>. Lixo eletrônico são todos os
+          dispositivos e componentes eletrônicos descartados.</p>
+        <p><strong>Questão 2:</strong> A resposta certa é a <strong>a</strong>. Mercúrio, cádmio e chumbo são altamente
+          tóxicos e comuns no e-lixo.</p>
+        <p><strong>Questão 3:</strong> A resposta certa é a <strong>c</strong>. O descarte correto é feito em pontos de
+          coleta especializados!</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>Lixo Eletrônico 2026 ©</p>
+  </footer>
+</body>
+
+</html>
